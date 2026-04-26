@@ -1,0 +1,230 @@
+.page-shell {
+  padding-bottom: 2.5rem;
+}
+
+.topbar {
+  margin: 1.5rem 64px 0;
+  padding: 0.9rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--surface);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 8px 20px rgba(12, 27, 49, 0.08);
+}
+
+.brand {
+  margin: 0;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-weight: 700;
+  color: var(--secondary);
+}
+
+.profile-page {
+  margin: 1.25rem 64px 0;
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.span-12 {
+  grid-column: span 12;
+}
+
+.span-5 {
+  grid-column: span 5;
+}
+
+.span-4 {
+  grid-column: span 4;
+}
+
+.span-3 {
+  grid-column: span 3;
+}
+
+.hero-row {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 1.1rem 1.3rem;
+}
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(21, 33, 54, 0.08);
+  padding: 1.25rem;
+}
+
+.profile-card {
+  border-top: 4px solid #8db6ec;
+}
+
+.preference-card {
+  border-top: 4px solid #8ec8a9;
+}
+
+.state-card {
+  border-top: 4px solid #9da8d8;
+}
+
+.section-kicker {
+  margin: 0 0 0.35rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--muted);
+}
+
+h1 {
+  margin: 0;
+  font-size: 1.85rem;
+  line-height: 1.2;
+  color: var(--text-strong);
+}
+
+h2 {
+  margin: 0 0 0.9rem;
+  font-size: 1.18rem;
+  color: var(--text-strong);
+}
+
+.subtitle {
+  color: var(--muted);
+  margin-top: 0.45rem;
+}
+
+.profile-form {
+  margin-top: 0.5rem;
+  display: grid;
+  gap: 0.65rem;
+}
+
+.profile-form label {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.profile-form input,
+.profile-form textarea {
+  width: 100%;
+  border: 1px solid var(--line);
+  background: var(--surface);
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  font: inherit;
+  color: var(--text);
+  box-sizing: border-box;
+}
+
+.profile-form input::placeholder,
+.profile-form textarea::placeholder {
+  color: #8b9bb0;
+}
+
+.profile-form textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+.profile-form input:focus,
+.profile-form textarea:focus {
+  outline: 2px solid var(--focus);
+  outline-offset: 1px;
+}
+
+.input-hint {
+  margin: 0.2rem 0 0;
+  font-size: 0.86rem;
+  color: var(--muted);
+}
+
+.section-note {
+  margin: 0 0 1rem;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+
+.checkbox-row input {
+  width: 16px;
+  height: 16px;
+}
+
+.preference-card {
+  display: flex;
+  flex-direction: column;
+}
+
+.status-message {
+  margin-top: auto;
+  padding: 0.7rem;
+  border-radius: 10px;
+  font-weight: 700;
+}
+
+.status-message.info {
+  background: #edf5ff;
+  border: 1px solid #b8d1f4;
+  color: #204b85;
+}
+
+.status-message.success {
+  background: #eaf8ef;
+  border: 1px solid #bde4cb;
+  color: #1f6a3c;
+}
+
+.status-message.warning {
+  background: #fff4df;
+  border: 1px solid #f1d199;
+  color: #7d4c00;
+}
+
+.state-card pre {
+  margin: 0;
+  background: #162435;
+  color: #d7e5f8;
+  padding: 1rem;
+  border-radius: 12px;
+  overflow: auto;
+  min-height: 440px;
+}
+
+@media (max-width: 900px) {
+  .topbar {
+    margin: 1rem 1rem 0;
+    padding: 0.85rem 1rem;
+    align-items: flex-start;
+  }
+
+  .profile-page {
+    margin: 1rem;
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .span-12,
+  .span-5,
+  .span-4,
+  .span-3 {
+    grid-column: span 1;
+  }
+
+  .state-card pre {
+    min-height: 260px;
+  }
+}

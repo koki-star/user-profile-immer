@@ -1,0 +1,37 @@
+:root {
+  --primary: #2f6fb3;
+  --secondary: #1f4f84;
+  --bg: #f2f6fb;
+  --surface: #ffffff;
+  --text: #2a3a4e;
+  --text-strong: #192638;
+  --muted: #5f748d;
+  --line: #ccd8e6;
+  --focus: #3a84d8;
+
+  font-family: 'Trebuchet MS', 'Segoe UI', Tahoma, sans-serif;
+  line-height: 1.4;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--text);
+  background:
+    radial-gradient(circle at 18% 15%, #dbe9f8 0, transparent 30%),
+    radial-gradient(circle at 84% 20%, #f8ecd8 0, transparent 24%),
+    linear-gradient(160deg, #f8fbff 0%, #edf3f9 100%);
+}
+
+#root {
+  min-height: 100vh;
+}
